@@ -39,9 +39,8 @@
 ###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
-
 ## OUTPUT
-<img width="811" height="435" alt="image" src="https://github.com/user-attachments/assets/5726db34-c3f5-4c5c-b6c4-6696d9cef2bc" />
+![277963612-9e815f46-cb41-4ac5-ad2b-33c016146821](https://github.com/user-attachments/assets/4aa92661-e16c-4ddb-9def-b06f8fe6b7b1)
 
 
 ### Name: Madhunaja N
